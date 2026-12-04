@@ -1,0 +1,49 @@
+name: petcare_plus
+description: A new Flutter project for PetCare+.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # للشبكة والاتصال بالباك اند
+  dio: ^5.4.0
+  # لإدارة الحالة (State Management)
+  provider: ^6.1.1
+  # للتنقل بين الشاشات
+  go_router: ^13.0.1
+  # لتخزين التوكن بأمان
+  flutter_secure_storage: ^9.0.0
+  # لخطوط حلوة
+  google_fonts: ^6.1.0
+  # لأيقونات وتصاميم إضافية
+  flutter_svg: ^2.0.9
+  intl: ^0.19.0
+  flutter_local_notifications: ^19.0.0
+  timezone: ^0.10.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.13.1  # <-- ضيف هذا السطر
+
+
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts/Cairo-Regular.ttf
+        - asset: assets/fonts/Cairo-Bold.ttf
+          weight: 700
+  
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icon/app_icon.png"
+  min_sdk_android: 21
+
